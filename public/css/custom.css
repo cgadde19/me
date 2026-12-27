@@ -1,86 +1,193 @@
+/* ==========================================================================
+   Design layer — loaded after mdb.min.css so these rules win ties.
+   One calm azure accent, derived from the navy page background, used for
+   every interactive element. Cool off-white card surfaces, hairline borders.
+   ========================================================================== */
+:root {
+  --ink: #0a1220;
+  --ink-2: #0e1b33;
+  --blue-050: #e8eefb;
+  --blue-600: #2e66c5;
+  --blue-700: #24509c;
+  --blue-800: #1d4180;
+  --card: #f7f9fc;
+  --line: rgba(15, 30, 60, 0.08);
+  --muted: #5b6b84;
+  --on-dark: #b9c8e2;
+  /* re-point MDB's primary at the same palette */
+  --mdb-blue: #2e66c5;
+  --mdb-primary: #2e66c5;
+}
+
 body {
-    background-color: #0c1830;
+  background-color: var(--ink);
 }
 
-.card-center {
-    /* margin-top: 8%; */
-    margin-left: 10%;
-    width: 80%;
-    height: 78%;
-    position: absolute !important;
-    opacity: 2 !important;
-  }
+/* ---------- Buttons ---------- */
+.btn-primary {
+  background-color: var(--blue-600);
+  border-color: var(--blue-600);
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--blue-700);
+  border-color: var(--blue-700);
+}
 
-/* body{
-    overflow: scroll;
+/* ---------- Tab pills ---------- */
+.nav-pills .nav-link {
+  color: #43536e;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+.nav-pills .nav-link:hover {
+  background-color: var(--blue-050);
+  color: var(--blue-700);
+  transform: none;
+}
+.nav-pills .nav-link.active {
+  background-color: var(--blue-600);
+}
+.nav-pills .nav-link.active:hover {
+  background-color: var(--blue-700);
+  color: #fff;
+}
+.nav-link.active:hover {
+  color: #fff !important;
+}
 
-} */
+/* ---------- Accordions ---------- */
+.accordion-button {
+  color: #22304a;
+}
+.accordion-button:hover {
+  color: var(--blue-700);
+}
+.accordion-button:not(.collapsed) {
+  background-color: var(--blue-050);
+  color: var(--blue-800);
+}
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(46, 102, 197, 0.15);
+}
 
-.justified-text {
-    text-align: justify;
-  }
-
+/* ---------- Cards & lists ---------- */
+.custom-card {
+  opacity: 1 !important;
+  background-color: var(--card) !important;
+}
+.card-header {
+  border-bottom: 1px solid var(--line);
+}
+.list-group-item {
+  border-color: var(--line);
+}
 .card-body {
-    overflow-y: auto;
-    overflow-x: hidden;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.card-body::-webkit-scrollbar {
+  width: 0.5rem;
+}
+.card-body::-webkit-scrollbar-thumb {
+  background: rgba(20, 40, 80, 0.18);
+  border-radius: 1rem;
+}
+.card-body::-webkit-scrollbar-track {
+  background: transparent;
 }
 
+/* ---------- Text ---------- */
+.text-primary {
+  color: var(--blue-700) !important;
+}
+.text-muted {
+  color: var(--muted);
+}
+.text-white-50 {
+  color: var(--on-dark);
+}
+h1 {
+  letter-spacing: 0.25px;
+}
+::selection {
+  background: rgba(46, 102, 197, 0.22);
+}
+
+/* ---------- Footer ---------- */
+.bottom-icon:hover {
+  transform: scale(1.15);
+  color: var(--blue-700);
+}
+#visitStats {
+  color: var(--muted);
+}
+
+/* ---------- Layout (unchanged) ---------- */
+.card-center {
+  margin-left: 10%;
+  width: 80%;
+  height: 78%;
+  position: absolute !important;
+  opacity: 2 !important;
+}
+.justified-text {
+  text-align: justify;
+}
 .bg-custom-img {
-    background-image: url('../img/background_image.png') !important;
-}
-
-.custom-card{ 
-   opacity: 1 !important;
-   background-color: rgb(240, 240, 240) !important;
+  background-image: url('../img/background_image.png') !important;
 }
 .fit-center {
-    margin-top: 7%;
-    margin-left: 10%;
-    width: 90%;
-    height: 100%;
-    position: absolute !important;
+  margin-top: 7%;
+  margin-left: 10%;
+  width: 90%;
+  height: 100%;
+  position: absolute !important;
 }
-
-.exp-role{
-   padding-left: 3% !important;
-   padding-top: 1%;
+.exp-role {
+  padding-left: 3% !important;
+  padding-top: 1%;
 }
-
-.icon-size{
-    size: 100px !important;
+.icon-size {
+  size: 100px !important;
 }
-
-.nav-link:hover {
-    color: #0275d8 !important;
-    transform: scale(1.1);
-}
-
-.nav-link.active:hover {
-    color: white !important;
-}
-
-.bottom-icon:hover {
-    transform: scale(1.3);
-    color: #0275d8 !important;
-}
-
 .dp {
-    border-radius: 10px;
-    height: 80% !important;
+  border-radius: 10px;
+  height: 80% !important;
 }
-
-.pub-div:hover {
-    /* color: #0275d8 !important; */
-    background-color: white !important;
-    transform: scale(1.005);
-}
-
 .pub-div {
-    background-color: white !important;
+  background-color: #fff !important;
+}
+.pub-div:hover {
+  background-color: #fff !important;
+  transform: scale(1.005);
+}
+.list-group-item:hover {
+  color: var(--blue-700);
+  cursor: pointer;
 }
 
-.list-group-item:hover {
-    /* background-color: #0275d8; */
-    color: #0275d8;
-    cursor: pointer;
+/* ---------- List-group left tabs ---------- */
+.list-group .list-group-item.active {
+  background-color: var(--blue-600);
+  border-color: var(--blue-600);
+  color: #fff;
+}
+.list-group-item-action:hover:not(.active) {
+  background-color: var(--blue-050);
+  color: var(--blue-700);
+}
+
+/* ---------- Mobile: lay left tabs horizontally ---------- */
+@media (max-width: 767.98px) {
+  #list-tab {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  #list-tab .list-group-item {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 0.5rem 0.75rem;
+  }
 }
