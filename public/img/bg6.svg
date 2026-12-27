@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#0c1830"/>
+      <stop offset="0.55" stop-color="#0e1b33"/>
+      <stop offset="1" stop-color="#080f1d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#274b85" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#274b85" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g stroke="#7fb0ff" stroke-opacity="0.09" stroke-width="1" fill="none">
+    <path d="M120 200 L300 430 M300 430 L510 270 M510 270 L880 190 M510 270 L700 560 M700 560 L820 360 M880 190 L820 360 M820 360 L1070 430 M1070 430 L1260 270 M1260 270 L1540 200 M1070 430 L1450 540 M1450 540 L1370 790 M1260 270 L1370 790 M300 430 L60 540 M60 540 L240 720 M240 720 L620 780 M620 780 L700 560 M620 780 L1010 720 M1010 720 L1070 430 M1010 720 L1370 790 M1540 200 L1450 540"/>
+  </g>
+  <g fill="#9cc4ff">
+    <circle cx="120" cy="200" r="3.5" fill-opacity="0.20"/>
+    <circle cx="300" cy="430" r="4.5" fill-opacity="0.16"/>
+    <circle cx="510" cy="270" r="3.5" fill-opacity="0.22"/>
+    <circle cx="700" cy="560" r="4" fill-opacity="0.15"/>
+    <circle cx="880" cy="190" r="3.5" fill-opacity="0.20"/>
+    <circle cx="1070" cy="430" r="5" fill-opacity="0.14"/>
+    <circle cx="1260" cy="270" r="3.5" fill-opacity="0.20"/>
+    <circle cx="1450" cy="540" r="4" fill-opacity="0.15"/>
+    <circle cx="240" cy="720" r="3.5" fill-opacity="0.16"/>
+    <circle cx="620" cy="780" r="4" fill-opacity="0.14"/>
+    <circle cx="1010" cy="720" r="3.5" fill-opacity="0.16"/>
+    <circle cx="1370" cy="790" r="3.5" fill-opacity="0.14"/>
+    <circle cx="60" cy="540" r="3" fill-opacity="0.14"/>
+    <circle cx="1540" cy="200" r="3" fill-opacity="0.16"/>
+    <circle cx="820" cy="360" r="5.5" fill-opacity="0.18"/>
+    <circle cx="820" cy="360" r="12" fill-opacity="0.05"/>
+  </g>
+</svg>
