@@ -7,1231 +7,486 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-VPXTT87XD6');
     </script>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta http-equiv="x-ua-compatible" content="ie=edge" />
-    <title>Portfolio</title>
-    <!-- MDB icon -->
-    <link rel="icon" href="img/user.ico" type="image/x-icon" />
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.2/css/all.css" />
-    <!-- Google Fonts Roboto -->
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
-    />
-    <link rel="stylesheet" href="css/custom.css" />
-    <!-- MDB -->
-    <link rel="stylesheet" href="css/mdb.min.css" />
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0b0d" />
+    <meta name="description" content="Chaitanya Gadde — Lead AI Engineer at AT&T. Agentic AI, LLM systems, RAG, NLP and computer vision. Atlanta, GA." />
+    <title>Chaitanya Gadde — Lead AI Engineer</title>
+    <link rel="icon" href="img/user.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
   </head>
   <body>
-    
+    <!-- ================= NAV ================= -->
+    <header class="nav">
+      <div class="nav-inner">
+      <a class="nav-logo" href="#home">chaitanya gadde<span class="nav-dot">.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">about</a>
+        <a href="#experience">experience</a>
+        <a href="#research">research</a>
+        <a href="#projects">projects</a>
+        <a href="#skills">skills</a>
+        <a href="#education">education</a>
+        <a href="#contact">contact</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="nav-mini" id="termBtn" aria-label="Open terminal">[ ~ ] term</button>
+        <button class="nav-mini" id="paletteBtn" aria-label="Open command palette">[ ⌘K ] search</button>
+        <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer"><span></span><span></span><span></span></button>
+      </div>
+      </div>
+    </header>
 
-
-
-
-
-
-
-
-
-    <div class="bg-image" style="background-image: url('img/bg5.png'); height: 100vh;">
-
-
-      <!-- <div class="bg-image">
-        <div class="blur-overlay"></div>
-      </div> -->
-
-      <!-- <style>
-
-.bg-image {
-  position: relative;
-  height: 100vh;
-  background-image: url('img/bg5.png');
-  background-size: cover;
-  background-position: center;
-}
-
-.bg-image::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  backdrop-filter: blur(8px);
-  z-index: -1;
-}
-
-.content {
-  position: relative;
-  z-index: 1;
-  /* Other styles for your content */
-}
-
-      </style> -->
-
-
-
-
-
-
-
-
-
-      <!-- <div class="bg-image p-5 text-center shadow-1-strong rounded mb-5 text-white">
-  <h1 class="mb-3 h1" style="text-shadow: 1px 1px 1px black !important"><strong>Chaitanyavishnu Srinivas Gadde</strong></h1>
-</div> -->
-      <div class="mask" style="background-color: rgba(82, 190, 223, 0.2);">
-
-        <div class="bg-image p-4 text-center shadow-1-strong rounded text-white">
-          <h1 class="mb-3 h1" style="text-shadow: 1px 1px 1px black !important"><strong>Chaitanyavishnu Srinivas Gadde</strong></h1>
+    <main id="home">
+      <!-- ================= HERO ================= -->
+      <section class="hero">
+        <div class="hero-top mono">
+          <span>lead ai engineer — at&amp;t</span>
+          <span>atlanta, ga</span>
         </div>
-
-    <div class="card card-center custom-card">
-      <div class="card-header">
-      
-
-        <!-- Pills navs -->
-<ul class="nav nav-pills nav-justified" id="ex1" role="tablist">
-  <li class="nav-item" role="presentation">
-    <a
-      class="nav-link active"
-      id="ex5-tab-1"
-      data-mdb-toggle="pill"
-      href="#ex5-pills-1"
-      role="tab"
-      aria-controls="ex5-pills-1"
-      aria-selected="true"
-      ><i class="fas fa-user-alt fa-lg"></i>&ensp;About</a
-    >
-  </li>
-  <li class="nav-item" role="presentation">
-    <a
-      class="nav-link"
-      id="ex5-tab-2"
-      data-mdb-toggle="pill"
-      href="#ex5-pills-2"
-      role="tab"
-      aria-controls="ex5-pills-2"
-      aria-selected="false"
-      ><i class="fas fa-university fa-lg"></i>&ensp;Academics</a
-    >
-  </li>
-  <li class="nav-item" role="presentation">
-    <a
-      class="nav-link"
-      id="ex5-tab-3"
-      data-mdb-toggle="pill"
-      href="#ex5-pills-3"
-      role="tab"
-      aria-controls="ex5-pills-3"
-      aria-selected="false"
-      ><i class="fas fa-briefcase fa-lg"></i>&ensp;Experiences</a
-    >
-  </li>
-  <li class="nav-item" role="presentation">
-    <a
-      class="nav-link"
-      id="ex5-tab-4"
-      data-mdb-toggle="pill"
-      href="#ex5-pills-4"
-      role="tab"
-      aria-controls="ex5-pills-4"
-      aria-selected="false"
-      ><i class="fas fa-award fa-lg"></i>&ensp; Academic Projects</a
-    >
-  </li>
-  <li class="nav-item" role="presentation">
-    <a
-      class="nav-link"
-      id="ex5-tab-5"
-      data-mdb-toggle="pill"
-      href="#ex5-pills-5"
-      role="tab"
-      aria-controls="ex5-pills-5"
-      aria-selected="false"
-      ><i class="fas fa-cogs fa-lg"></i>&ensp;Research & Publications</a
-    >
-  </li>
-
-  <!-- <li class="nav-item" role="presentation">
-    <a
-      class="nav-link"
-      id="ex5-tab-6"
-      data-mdb-toggle="pill"
-      href="#ex5-pills-6"
-      role="tab"
-      aria-controls="ex5-pills-6"
-      aria-selected="false"
-      ><i class="fas fa-cogs fa-lg"></i>&ensp;Skills</a
-    >
-  </li> -->
-</ul>
-</div>
-<!-- Pills navs -->
-<!-- Pills content -->
-<div class="card-body">
-<div class="tab-content" id="ex2-content">
-  <div
-    class="tab-pane fade show active"
-    id="ex5-pills-1"
-    role="tabpanel"
-    aria-labelledby="ex5-tab-1"
-  >
-  <h3 class="text-muted">About</h3>
-  
-
-  <div class="row" >
-    <div class="col-sm-3 card-body text-center">
-      <img src="img/headshot.png" class="card-img-top" alt="..."  style="border-radius: 10px;"/>
-          <br>
-          <br>
-          <a href="#" onclick="hide_video('https://drive.google.com/file/d/1tJeuTJWqxTLZZsrrBVhzrLZcvupcXazT/preview')" data-mdb-toggle="modal" data-mdb-target="#modal1" class="btn btn-primary" ><i class="fas fa-file fa-xl"></i>&emsp;Resume</a>
-
+        <h1 class="hero-name">Chaitanya <em>Gadde</em></h1>
+        <div class="hero-sub">
+          <p class="hero-lede">
+            I build <strong>agentic AI and LLM systems</strong> — and the research underneath them.
+            From drone perception at IISc to enterprise AI at AT&amp;T. Two publications, a 4.0 MS,
+            and one habit: turning papers into production.
           </p>
+          <p class="hero-cmd mono" aria-label="terminal summary"><span class="t-prompt">$</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+        </div>
+        <div class="hero-facts mono">
+          <div><span class="k">now</span><span class="v">at&amp;t · jun 2025—</span></div>
+          <div><span class="k">before</span><span class="v">novelis · intralinks · iisc</span></div>
+          <div><span class="k">papers</span><span class="v">ieee/acm chase · ieee</span></div>
+          <div><span class="k">ms cs</span><span class="v">georgia state · 4.0</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="resume.pdf" download>resume ↓</a>
+          <a class="btn" href="#research">research ↓</a>
+          <a class="btn" href="https://github.com/ChaitanyaGadde98" target="_blank" rel="noopener">github ↗</a>
+          <a class="btn" href="https://in.linkedin.com/in/chaitanyagadde98" target="_blank" rel="noopener">linkedin ↗</a>
+        </div>
+      </section>
 
-      </div>  
-    
-    <div class="col-sm-6 card-body">
-
-
-          <h5 class="card-title">Hello, how are you doing..?</h5>
-          <p></p>
-          <p class="card-text justified-text">
-            Hello, I'm <b>Chaitanya</b>, a Computer Science graduate student at Georgia State University. I specialize in data science, machine learning, NLP, and computer vision AI, backed by a rich technical background. I'm currently applying these skills as a Graduate Research Assistant at the MORSE Studio Lab while pursuing my academics. My work involves leveraging advanced AI and ML models to innovate in areas like hand rehabilitation and stroke survivor care.
+      <!-- ================= 01 ABOUT ================= -->
+      <section id="about">
+        <header class="sec-head reveal"><span class="idx mono">01</span><h2>about</h2><span class="rule"></span></header>
+        <div class="about-grid">
+          <div class="about-lede reveal">
+            <p class="lede">Turning <em>papers</em> into <em>production</em>.</p>
+            <figure class="about-fig">
+              <img src="img/headshot.png" alt="Portrait of Chaitanya Gadde" />
+              <figcaption class="mono">fig. 0 — chaitanya gadde</figcaption>
+            </figure>
+          </div>
+          <div class="about-body reveal">
+            <p>
+              I'm a <strong>Lead AI Engineer at AT&amp;T</strong>, designing and shipping agentic,
+              LLM-powered solutions at enterprise scale. My work sits where research meets
+              production — <strong>AI agents, LLMs, RAG, NLP and computer vision</strong> — building
+              systems that learn, reason, and work for humans.
             </p>
-            <p class="card-text justified-text">  
-              With previous experience as a Data Scientist at SS&C Intralinks and a Research Assistant at the Indian Institute of Science, I've been able to drive impactful solutions and improvements. My innovative academic projects and published research papers echo my passion and skill in my field. Actively seeking full-time opportunities, I am eager to apply my technical expertise, hands-on experience, and innovative thinking to make substantial contributions in data science and AI, all while fostering the growth of the organization I join and advancing our collective digital future.
-                      </p>
-          
-
-    </div>
-    <div class="col-sm-3 card-body">
-
-        
-          <h5 class="text-center">Research Domains</h5>
-          <ul class="list-group"> 
-            <li class="list-group-item"> Data Science</li>
-            <li class="list-group-item"> Artificial Intelligence</li>
-            <li class="list-group-item"> Machine Learning</li>
-            <li class="list-group-item"> Deep Learning</li>
-            <li class="list-group-item"> Natural Language Processing</li>
-            <li class="list-group-item"> Computer Vision</li>
-            <!-- <li class="list-group-item"> Computer Vision</li> -->
-          </ul>
-        </div>
-  </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  </div>
-  <div
-    class="tab-pane fade"
-    id="ex5-pills-2"
-    role="tabpanel"
-    aria-labelledby="ex5-tab-2"
-  >
-  <h3 class="text-muted">Academics</h3>
-  <br>
-    <div class="accordion text-center" id="accordionExample">
-
-
-
-
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingZero">
-          <button
-            class="accordion-button"
-            type="button"
-            data-mdb-toggle="collapse"
-            data-mdb-target="#collapseZero"
-            aria-expanded="true"
-            aria-controls="collapseZero"
-          >
-            Master of Science (2022 - 2023)
-          </button>
-        </h2>
-        <div
-          id="collapseZero"
-          class="accordion-collapse collapse show"
-          aria-labelledby="headingZero"
-          data-mdb-parent="#accordionExample"
-        >
-          <div class="accordion-body">
-            
-            <div class="row">
-              <div class="col-md-6">
-                <p>Computer Science<br> <b>Georgia State University, Atlanta, GA, United States</b> </p>
-              </div>
-              <div class="col-md-6">
-                <p>GPA: <b>4.0/4.0</b> – <i>Distinction</i></p>
-              </div>
-            </div>
-
-
-
-
+            <p>
+              Before AT&amp;T: a natural-language-to-SQL analytics platform with RAG at
+              <strong>Novelis</strong>, document intelligence at <strong>SS&amp;C Intralinks</strong>,
+              autonomous drone perception at <strong>IISc</strong>, and AI-driven hand rehabilitation
+              at Georgia State's <strong>MORSE Studio Lab</strong>.
+            </p>
+            <ul class="facts mono">
+              <li><span>focus</span>agents · llm systems · rag · cv</li>
+              <li><span>stack</span>python · spark · k8s · flask · azure</li>
+              <li><span>reach</span>cvsgadde@gmail.com</li>
+            </ul>
           </div>
-          
         </div>
+      </section>
+
+      <!-- ================= 02 EXPERIENCE ================= -->
+      <section id="experience">
+        <header class="sec-head reveal"><span class="idx mono">02</span><h2>experience</h2><span class="rule"></span></header>
+        <ol class="index-list">
+          <li class="index-row reveal">
+            <span class="row-dates mono">2025 — now</span>
+            <div class="row-main">
+              <h3>Lead AI Engineer <span class="co">at&amp;t</span></h3>
+              <p>Leading the design and delivery of agentic AI and LLM systems at enterprise scale.</p>
+            </div>
+            <span class="row-loc mono">atlanta, ga</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2024 — 25</span>
+            <div class="row-main">
+              <h3>Senior AI/ML Engineer <span class="co">ibs / amdocs</span></h3>
+              <p>AI/ML solutions for enterprise communication platforms.</p>
+            </div>
+            <span class="row-loc mono">atlanta, ga</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2023 — 24</span>
+            <div class="row-main">
+              <h3>AI Engineer (Co-op) <span class="co">novelis</span></h3>
+              <p>NL-to-SQL analytics with RAG — FAISS retrieval, GPT-4 synthesis, Spark SQL over delta tables, continuous-learning feedback loop.</p>
+            </div>
+            <span class="row-loc mono">atlanta, ga</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2022 — 24</span>
+            <div class="row-main">
+              <h3>Graduate Research Assistant <span class="co">morse studio lab · gsu</span></h3>
+              <p>mHandRehab — MediaPipe hand tracking, K-means and autoencoders, jerkiness-analysis baseline, live NJS scoring on Azure.</p>
+            </div>
+            <span class="row-loc mono">atlanta, ga</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2023</span>
+            <div class="row-main">
+              <h3>Graduate Teaching Assistant <span class="co">georgia state university</span></h3>
+              <p>Mentored 60+ students in web technologies — HTML, CSS, PHP, MySQL.</p>
+            </div>
+            <span class="row-loc mono">atlanta, ga</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2021 — 22</span>
+            <div class="row-main">
+              <h3>Data Scientist, R&amp;D <span class="co">ss&amp;c intralinks</span></h3>
+              <p>RoBERTa · BERT · T5 · ELMo for document analysis, summarization and knowledge graphs; 92% accuracy; pipelines on Kubernetes + Flask.</p>
+            </div>
+            <span class="row-loc mono">hyderabad, in</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2020 — 21</span>
+            <div class="row-main">
+              <h3>Junior Data Scientist, R&amp;D <span class="co">ss&amp;c intralinks</span></h3>
+              <p>Snorkel weakly-supervised training framework; PySpark pipelines; 86% accuracy with less manual labeling.</p>
+            </div>
+            <span class="row-loc mono">hyderabad, in</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2019 — 20</span>
+            <div class="row-main">
+              <h3>Research Intern <span class="co">indian institute of science</span></h3>
+              <p>FOAM — obstacle avoidance for quadrotors via multi-sensor fusion, validated in AirSim and on a custom drone. YOLO + U-Net UGV perception.</p>
+            </div>
+            <span class="row-loc mono">bengaluru, in</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2018 — 19</span>
+            <div class="row-main">
+              <h3>R&amp;D Intern <span class="co">curl</span></h3>
+              <p>RIFT — drone road identification and tracking; ArUco precision landing; IMU + 3D LiDAR data logging.</p>
+            </div>
+            <span class="row-loc mono">bengaluru, in</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2018</span>
+            <div class="row-main">
+              <h3>Teaching Assistant <span class="co">rgukt, nuzvid</span></h3>
+              <p>Python programming fundamentals for first-year IT undergraduates.</p>
+            </div>
+            <span class="row-loc mono">nuzvid, in</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ================= 03 RESEARCH ================= -->
+      <section id="research">
+        <header class="sec-head reveal"><span class="idx mono">03</span><h2>research</h2><span class="rule"></span></header>
+        <p class="sec-intro reveal">Ten research threads across agentic systems, language, vision and robotics. Hover to trace the connections; click a node to inspect it.</p>
+        <figure class="fig-graph reveal">
+          <canvas id="graph" aria-label="Interactive research topic graph"></canvas>
+          <figcaption class="mono" id="graphCaption">fig. 1 — research map</figcaption>
+        </figure>
+        <ol class="pubs">
+          <li class="pub-row reveal">
+            <span class="pub-y mono">2023</span>
+            <div class="pub-main">
+              <h3>Developing and Characterizing the Baseline Standard to Evaluate Virtual Camera Based Hand Rehabilitation</h3>
+              <p class="mono">ieee/acm chase · applications, systems and engineering technologies</p>
+            </div>
+            <div class="pub-links mono">
+              <button class="pub-act" data-bib="chase23" type="button">bibtex</button>
+            </div>
+          </li>
+          <li class="pub-row reveal">
+            <span class="pub-y mono">2021</span>
+            <div class="pub-main">
+              <h3>Fast Obstacle Avoidance Motion in Small Quadcopter Operation in a Cluttered Environment</h3>
+              <p class="mono">ieee · electronics, computing &amp; communication technologies</p>
+            </div>
+            <div class="pub-links mono">
+              <a class="pub-act" href="https://ieeexplore.ieee.org/document/9622631" target="_blank" rel="noopener">ieee ↗</a>
+              <button class="pub-act" data-bib="ieee21" type="button">bibtex</button>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ================= 04 PROJECTS ================= -->
+      <section id="projects">
+        <header class="sec-head reveal"><span class="idx mono">04</span><h2>projects</h2><span class="rule"></span></header>
+        <div class="pf mono reveal" role="group" aria-label="Filter projects">
+          <button class="pf-btn active" data-filter="all">all</button>
+          <button class="pf-btn" data-filter="llm">llm</button>
+          <button class="pf-btn" data-filter="nlp">nlp</button>
+          <button class="pf-btn" data-filter="cv">cv</button>
+          <button class="pf-btn" data-filter="robotics">robotics</button>
+          <button class="pf-btn" data-filter="data">data</button>
+        </div>
+        <ol class="index-list proj-list">
+          <li class="index-row proj-row reveal" data-tags="cv data">
+            <span class="row-idx mono">01</span>
+            <div class="row-main">
+              <h3>mHandRehab — virtual camera hand rehabilitation</h3>
+              <p class="mono row-tags">cv · data · mediapipe · azure · health ai</p>
+            </div>
+            <span class="row-link mono"><a href="https://drive.google.com/file/d/1tJeuTJWqxTLZZsrrBVhzrLZcvupcXazT/preview" target="_blank" rel="noopener">demo ↗</a></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="nlp llm">
+            <span class="row-idx mono">02</span>
+            <div class="row-main">
+              <h3>Docu360 — document analysis &amp; knowledge graphs</h3>
+              <p class="mono row-tags">nlp · llm · roberta · t5 · knowledge graphs</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="nlp data">
+            <span class="row-idx mono">03</span>
+            <div class="row-main">
+              <h3>Weakly-supervised text classification</h3>
+              <p class="mono row-tags">nlp · data · snorkel · weak supervision</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="nlp">
+            <span class="row-idx mono">04</span>
+            <div class="row-main">
+              <h3>Document classification with transformers</h3>
+              <p class="mono row-tags">nlp · roberta-large · flask · aws</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="nlp">
+            <span class="row-idx mono">05</span>
+            <div class="row-main">
+              <h3>Abstractive text summarizer</h3>
+              <p class="mono row-tags">nlp · t5 · billsum · flask</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="robotics cv">
+            <span class="row-idx mono">06</span>
+            <div class="row-main">
+              <h3>FOAM — fast obstacle avoidance motion</h3>
+              <p class="mono row-tags">robotics · cv · uav · sensor fusion</p>
+            </div>
+            <span class="row-link mono">
+              <a href="https://ieeexplore.ieee.org/document/9622631" target="_blank" rel="noopener">paper ↗</a>
+              <a href="https://drive.google.com/file/d/1-DR5tRgnM9id_4xUS6sm2mPwI6QRMOoh/preview" target="_blank" rel="noopener">video ↗</a>
+            </span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="robotics cv">
+            <span class="row-idx mono">07</span>
+            <div class="row-main">
+              <h3>Autonomous UGV — lane following &amp; avoidance</h3>
+              <p class="mono row-tags">robotics · cv · yolo · opencv</p>
+            </div>
+            <span class="row-link mono"><a href="https://drive.google.com/file/d/1HJwmBlkFeK8tRuK-AldyhR3X1C14KZSi/preview" target="_blank" rel="noopener">video ↗</a></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="robotics cv">
+            <span class="row-idx mono">08</span>
+            <div class="row-main">
+              <h3>RIFT — road identification, following &amp; tracking</h3>
+              <p class="mono row-tags">robotics · cv · u-net · yolo-lite</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="robotics cv">
+            <span class="row-idx mono">09</span>
+            <div class="row-main">
+              <h3>Precision landing for UAVs</h3>
+              <p class="mono row-tags">robotics · cv · aruco · control</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="cv data">
+            <span class="row-idx mono">10</span>
+            <div class="row-main">
+              <h3>Bread classification with meta-cognition</h3>
+              <p class="mono row-tags">cv · data · yolo · meta-learning</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="cv data">
+            <span class="row-idx mono">11</span>
+            <div class="row-main">
+              <h3>Class attendance system</h3>
+              <p class="mono row-tags">cv · data · opencv · face recognition</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="nlp data">
+            <span class="row-idx mono">12</span>
+            <div class="row-main">
+              <h3>NewsCategorizer</h3>
+              <p class="mono row-tags">nlp · data · transformers · news api</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+          <li class="index-row proj-row reveal" data-tags="cv">
+            <span class="row-idx mono">13</span>
+            <div class="row-main">
+              <h3>Personality assessment from facial features</h3>
+              <p class="mono row-tags">cv · haar cascade · regression</p>
+            </div>
+            <span class="row-link mono"></span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ================= 05 SKILLS ================= -->
+      <section id="skills">
+        <header class="sec-head reveal"><span class="idx mono">05</span><h2>skills</h2><span class="rule"></span></header>
+        <div class="skills-grid">
+          <div class="skill-col reveal">
+            <h3 class="mono">ai &amp; genai</h3>
+            <p>llms · ai agents · agent harness · memory for ai · rag · fine-tuning · gpt-4 / gpt-4-vision · code-llama</p>
+          </div>
+          <div class="skill-col reveal">
+            <h3 class="mono">nlp</h3>
+            <p>roberta · bert · t5 · elmo · snorkel · summarization · knowledge graphs · text classification</p>
+          </div>
+          <div class="skill-col reveal">
+            <h3 class="mono">vision &amp; robotics</h3>
+            <p>yolo · u-net · opencv · mediapipe · aruco · sensor fusion · autoencoders · k-means</p>
+          </div>
+          <div class="skill-col reveal">
+            <h3 class="mono">data &amp; cloud</h3>
+            <p>spark sql · delta lake · pyspark · kubernetes · flask · azure · aws · sql</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 06 EDUCATION ================= -->
+      <section id="education">
+        <header class="sec-head reveal"><span class="idx mono">06</span><h2>education</h2><span class="rule"></span></header>
+        <ol class="index-list">
+          <li class="index-row reveal">
+            <span class="row-dates mono">2022 — 24</span>
+            <div class="row-main">
+              <h3>MS, Computer Science <span class="co">georgia state university</span></h3>
+              <p>GPA 4.0 / 4.0 — distinction.</p>
+            </div>
+            <span class="row-loc mono">atlanta, ga</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2016 — 20</span>
+            <div class="row-main">
+              <h3>BTech, Computer Science &amp; Engineering <span class="co">rgukt, nuzvid</span></h3>
+              <p>GPA 9.0 / 10 — distinction.</p>
+            </div>
+            <span class="row-loc mono">nuzvid, in</span>
+          </li>
+          <li class="index-row reveal">
+            <span class="row-dates mono">2014 — 16</span>
+            <div class="row-main">
+              <h3>Pre-university course (PCM-IT) <span class="co">rgukt, nuzvid</span></h3>
+              <p>GPA 8.20 / 10.</p>
+            </div>
+            <span class="row-loc mono">nuzvid, in</span>
+          </li>
+        </ol>
+        <div class="edu-cols">
+          <div class="edu-col reveal">
+            <h3 class="mono">certifications</h3>
+            <ul>
+              <li>microsoft certified: azure fundamentals</li>
+              <li>programming with python</li>
+              <li>memory for ai applications with mongodb</li>
+            </ul>
+          </div>
+          <div class="edu-col reveal">
+            <h3 class="mono">awards</h3>
+            <ul>
+              <li>invaluable award</li>
+              <li>at&amp;t — connection award</li>
+            </ul>
+          </div>
+          <div class="edu-col reveal">
+            <h3 class="mono">languages</h3>
+            <ul>
+              <li>telugu — native</li>
+              <li>english — professional</li>
+              <li>hindi — professional</li>
+              <li>marathi</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 07 CONTACT ================= -->
+      <section id="contact">
+        <header class="sec-head reveal"><span class="idx mono">07</span><h2>contact</h2><span class="rule"></span></header>
+        <h2 class="contact-big reveal">Let's build something <em>intelligent.</em></h2>
+        <p class="contact-sub reveal">Open to conversations about AI agents, LLM systems and applied research. The fastest way to reach me is email.</p>
+        <div class="contact-actions reveal">
+          <a class="contact-mail mono" href="mailto:cvsgadde@gmail.com">cvsgadde@gmail.com</a>
+          <div class="contact-links mono">
+            <button class="pub-act" id="copyEmail" type="button">copy</button>
+            <a href="https://github.com/ChaitanyaGadde98" target="_blank" rel="noopener">github ↗</a>
+            <a href="https://in.linkedin.com/in/chaitanyagadde98" target="_blank" rel="noopener">linkedin ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot-inner mono">
+        <span>© <span id="year">2026</span> chaitanya gadde · designed &amp; built from scratch</span>
+        <span id="visitStats" class="mono" hidden></span>
+        <span><kbd>⌘K</kbd> palette · <kbd>~</kbd> terminal · <a href="#home">top ↑</a></span>
       </div>
-
-
-
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingOne">
-          <button
-            class="accordion-button collapsed"
-            type="button"
-            data-mdb-toggle="collapse"
-            data-mdb-target="#collapseOne"
-            aria-expanded="false"
-            aria-controls="collapseOne"
-          >
-            Bachelor of Technology (2016 - 2020)
-          </button>
-        </h2>
-        <div
-          id="collapseOne"
-          class="accordion-collapse collapse"
-          aria-labelledby="headingOne"
-          data-mdb-parent="#accordionExample"
-        >
-          <div class="accordion-body">
-            
-            <div class="row">
-              <div class="col-md-6">
-                <p>Department of Computer Science & Engineering <br> <b>Rajiv Gandhi University of Knowledge Technologies, Nuzvid, AP, India</b> </p>
-              </div>
-              <div class="col-md-6">
-                <p>GPA: <b>9.0/10</b> – <i>Distinction</i></p>
-              </div>
-            </div>
-
-
-
-
-          </div>
-          
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingTwo">
-          <button
-            class="accordion-button collapsed"
-            type="button"
-            data-mdb-toggle="collapse"
-            data-mdb-target="#collapseTwo"
-            aria-expanded="false"
-            aria-controls="collapseTwo"
-          >
-           Pre University Course (2014 - 2016)
-          </button>
-        </h2>
-        <div
-          id="collapseTwo"
-          class="accordion-collapse collapse"
-          aria-labelledby="headingTwo"
-          data-mdb-parent="#accordionExample"
-        >
-        
-        <div class="accordion-body">
-            
-          <div class="row">
-            <div class="col-md-6">
-              <p>PCM-IT<br> <b>Rajiv Gandhi University of Knowledge Technologies, Nuzvid, AP, India</b> </p>
-            </div>
-            <div class="col-md-6">
-              <p>GPA: <b>8.20/10</b> – <i>Distinction</i></p>
-            </div>
-          </div>
-        </div>
-
-
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header" id="headingThree">
-          <button
-            class="accordion-button collapsed"
-            type="button"
-            data-mdb-toggle="collapse"
-            data-mdb-target="#collapseThree"
-            aria-expanded="false"
-            aria-controls="collapseThree"
-          >
-            Secondary School (10 <sup>th</sup>- Grade) (2014)
-          </button>
-        </h2>
-        <div
-          id="collapseThree"
-          class="accordion-collapse collapse"
-          aria-labelledby="headingThree"
-          data-mdb-parent="#accordionExample"
-        >
-        <div class="accordion-body">
-            
-          <div class="row">
-            <div class="col-md-6">
-              <p><b>Kendriya Vidyalaya, India Security Press (I.S.P.)<br> Nashik, Maharashtra, India</b> </p>
-            </div>
-            <div class="col-md-6">
-              <p>GPA: <b>9.40/10</b> – <i>Distinction</i></p>
-            </div>
-          </div>
-
-
-
-
-        </div>
-        </div>
-      </div>
-    </div>
-
-
-
-  </div>
-
-  <div
-    class="tab-pane fade"
-    id="ex5-pills-3"
-    role="tabpanel"
-    aria-labelledby="ex5-tab-3"
-  > 
-
-  <h3 class="text-muted">Experiences</h3>
-  <br>
-    <div class="row">
-      <div class="col-2">
-        <div class="list-group" id="list-tab" role="tablist">
-
-
-          <a
-            class="list-group-item list-group-item-action active"
-            id="list-home-list"
-            data-mdb-toggle="list"
-            href="#list-home"
-            role="tab"
-            aria-controls="list-home"
-            >Graduate Research Assistatnt</a
-          >
-
-          <a
-            class="list-group-item list-group-item-action"
-            id="list-job-list"
-            data-mdb-toggle="list"
-            href="#list-job"
-            role="tab"
-            aria-controls="list-home"
-            >Full Time</a
-          >
-          <a
-            class="list-group-item list-group-item-action"
-            id="list-profile-list"
-            data-mdb-toggle="list"
-            href="#list-profile"
-            role="tab"
-            aria-controls="list-profile"
-            >Research
-             Internship</a
-          >
-          <a
-            class="list-group-item list-group-item-action"
-            id="list-messages-list"
-            data-mdb-toggle="list"
-            href="#list-messages"
-            role="tab"
-            aria-controls="list-messages"
-            >Industry Internship</a
-          >
-        </div>
-      </div>
-
-
-      <div class="col-10">
-        <div class="tab-content" id="nav-tabContent">
-          <div
-            class="tab-pane fade show active"
-            id="list-home"
-            role="tabpanel"
-            aria-labelledby="list-home-list"
-          >
-          
-        
-
-
-
-          <div class="card border">
-          <div class="row exp-role">
-            <div class="col-md-8">
-              <h4> <b>Graduate Research Assistant</b> </h4>
-              <p class="text-muted"><b> MORSE Studio Lab - Georgia State University, Atlanta</b></p>
-            </div>
-            <div class="col-md-4">
-              <i>August 2022 - Present</i>
-              <p class="text-muted"> Guide: Prof. Ashwin Ashok</p>
-            </div>
-          </div>
-          <div class="accordion" id="accordionExp0">
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingExp0">
-                <button
-                  class="accordion-button"
-                  type="button"
-                  data-mdb-toggle="collapse"
-                  data-mdb-target="#collapseOneExp0"
-                  aria-expanded="true"
-                  aria-controls="collapseOneExp0"
-                >
-                Virtual Camera Based Hand Rehabilitaion Application - (mHandRehab)
-                </button>
-              </h2>
-              <div
-                id="collapseOneExp0"
-                class="accordion-collapse collapse show"
-                aria-labelledby="headingExp0"
-                data-mdb-parent="#accordionExp0"
-              >
-                <div class="accordion-body justified-text">
-                  <ul>
-                    <li> Crafted an advanced AI/ML-based hand rehabilitation system that utilized data segmentation techniques like Kmeans Clustering and Auto Encoders, optimizing patient care. Integrated Google’s Mediapipe hand recognition model for accurate and reliable hand tracking and analysis, enhancing the system’s performance.</li>
-                    <li> Created a jerkiness analysis baseline for stroke survivors, improving hand function quality assessment and rehab strategy development.</li>
-                    <li>Designed and launched a real-time web application on Azure, integrating SQL for data storage, offering live hand tracking, live NJS score line charts and user feedback with 95% accuracy.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            
-          </div>
-        </div>
-
-
-          </div>
-          
-
-
-
-
-
-
-
-
-
-          <div
-          class="tab-pane fade"
-          id="list-job"
-          role="tabpanel"
-          aria-labelledby="list-job-list"
-        >
-        <div class="card border">
-        <div class="row exp-role">
-          <div class="col-md-8">
-            <h4> <b>Data Scientist</b> </h4>
-            <p class="text-muted"><b> Intralinks - R&D, Hyderabad</b></p>
-          </div>
-          <div class="col-md-4">
-            <i>Jul 2020 - Jul 2022</i>
-          </div>
-        </div>
-        <div class="accordion" id="accordionExp1">
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingExp1">
-              <button
-                class="accordion-button"
-                type="button"
-                data-mdb-toggle="collapse"
-                data-mdb-target="#collapseOneExp1"
-                aria-expanded="true"
-                aria-controls="collapseOneExp1"
-              >
-              Docu360 - AI-Driven Document Analysis and Knowledge Graph Generation
-              </button>
-            </h2>
-            <div
-              id="collapseOneExp1"
-              class="accordion-collapse collapse show"
-              aria-labelledby="headingExp1"
-              data-mdb-parent="#accordionExp1"
-            >
-              <div class="accordion-body justified-text">
-                <ul>
-                  <li> Leveraged data analysis, machine learning, and natural language processing to build AI services using advanced NLP models like RoBERTA, GPT, BERT, T5, and ELMo, driving document analysis, summarization, and the creation of knowledge graphs and recommendation systems.</li>
-                  <li> Employed statistical modeling and optimization techniques, including LLM tuning, to enhance AI model performance, resulting in a 90% accuracy in predictive modeling.</li>
-                  <li>Orchestrated end-to-end AI model development, from data cleaning/preprocessing to validation, leveraging big data frameworks like Kubernetes and Flask for efficient data pipeline creation and automated deployment.</li>
-                  <li>Facilitated cross-functional collaboration for production systems implementation, adhering to software development methodologies like Agile, and used version control systems like Git.</li>
-                  <li>Kept up-to-date with the latest AI and machine learning advancements, fostering innovative solution development.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingExp1Two">
-              <button
-                class="accordion-button collapsed"
-                type="button"
-                data-mdb-toggle="collapse"
-                data-mdb-target="#collapseExp1Two"
-                aria-expanded="false"
-                aria-controls="collapseExp1Two"
-              >
-              Weakly Supervised Training Framework using Snorkel-Metal for Text Classification
-              </button>
-            </h2>
-            <div
-              id="collapseExp1Two"
-              class="accordion-collapse collapse"
-              aria-labelledby="headingExp1Two"
-              data-mdb-parent="#accordionExp1"
-            >
-              <div class="accordion-body justified-text">
-                <ul>
-                  <li> Constructed a Snorkel-based weakly supervised training framework, reducing manual labeling efforts and cost, leading to improved data governance.</li>
-                  <li> Devised custom labeling functions to label unlabeled datasets, thus transforming data integration processes.</li>
-                  <li> Employed Snorkel-Metal to generate probabilistic labels for the dataset, forming the basis for subsequent transformer model training, enhancing data modeling techniques.</li>
-                  <li>Innovated by generating a labeled dataset to train on, thereby incorporating an aspect of AI ethics into the project.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingExp1Three">
-              <button
-                class="accordion-button collapsed"
-                type="button"
-                data-mdb-toggle="collapse"
-                data-mdb-target="#collapseExp1Three"
-                aria-expanded="false"
-                aria-controls="collapseExp1Three"
-              >
-              Document Classification using Transformers
-              </button>
-            </h2>
-            <div
-              id="collapseExp1Three"
-              class="accordion-collapse collapse"
-              aria-labelledby="headingExp1Three"
-              data-mdb-parent="#accordionExp1"
-            >
-              <div class="accordion-body justified-text">
-                <ul>
-                  <li> Utilized machine learning engineering to implement a custom-trained Roberta-large Transformer model, classifying documents into desired categories, thereby improving data architecture.</li>
-                  <li> Optimized the Transformer model using various hyperparameters, showcasing proficiency in hyperparameter tuning.</li>
-                  <li> Developed an API service using Python programming and Flask for inference of the document classifier and deployed it on an AWS EC2 instance, demonstrating competence in cloud computing and distributed computing frameworks.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingExp1Four">
-              <button
-                class="accordion-button collapsed"
-                type="button"
-                data-mdb-toggle="collapse"
-                data-mdb-target="#collapseExp1Four"
-                aria-expanded="false"
-                aria-controls="collapseExp1Four"
-              >
-              Abstractive Text Summarizer using Transformers
-              </button>
-            </h2>
-            <div
-              id="collapseExp1Four"
-              class="accordion-collapse collapse"
-              aria-labelledby="headingExp1Four"
-              data-mdb-parent="#accordionExp1"
-            >
-              <div class="accordion-body justified-text">
-                <ul>
-                  <li> Implemented an abstractive text summarizer using the Transformer model (T5), demonstrating skills in natural language processing and text classification.</li>
-                  <li> Fine-tuned the abstractive text summarizer model on the BillSum Dataset, demonstrating the ability in topic modeling and language modeling.</li>
-                  <li> Built an API service for the inference of the summarizer model using Flask, deploying it on an AWS EC2 instance, reflecting proficiency in web development frameworks and AI engineering.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-
-
-
-
-        </div>
-      </div>
-
-
-        </div>
-
-
-
-
-
-
-
-
-
-
-          <div
-            class="tab-pane fade"
-            id="list-profile"
-            role="tabpanel"
-            aria-labelledby="list-profile-list"
-          >
-            
-          
-          <div class="card border">
-          <div class="row exp-role">
-            <div class="col-md-8">
-              <h4> <b>Research Assistant Intern</b> </h4>
-              <p class="text-muted"><b>  AIRL, Indian Institute of Science, Bengaluru</b></p>
-              
-            </div>
-            <div class="col-md-4">
-              <i>Aug 2019 - March 2020</i>
-              <p class="text-muted"> Guide: Prof. Suresh Sundaram</p>
-            </div>
-          </div>
-          
-          <div class="accordion" id="accordionExp2">
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingExp2">
-                <button
-                  class="accordion-button"
-                  type="button"
-                  data-mdb-toggle="collapse"
-                  data-mdb-target="#collapseOneExp2"
-                  aria-expanded="true"
-                  aria-controls="collapseOneExp2"
-                >
-                Sense & Avoid algorithm for UAV system - Fast Obstacle Avoidance Motion (FOAM)
-                </button>
-              </h2>
-              <div
-                id="collapseOneExp2"
-                class="accordion-collapse collapse show"
-                aria-labelledby="headingExp2"
-                data-mdb-parent="#accordionExp2"
-              >
-                <div class="accordion-body">
-                  <ul>
-                    <li> Developed a low-latency perception algorithm using multi-sensor fusion for autonomous operation of quadcopter in an unknown cluttered environment.</li>
-                    <li> The key advantages of this approach are the low-computational latency of the perception-action algorithm for a fast-moving small quadcopter.</li>
-                    <li> The performance of the FOAM is evaluated in a simulated environment using AIRSIM and also in a real environment with a custom-designed drone.</li>
-                    <p class="text-center"><small class="text-primary"> <a href="https://ieeexplore.ieee.org/document/9622631" target="_blank" >[Publication Link]</a> &emsp; <a href="#" onclick="hide_video('https://drive.google.com/file/d/1-DR5tRgnM9id_4xUS6sm2mPwI6QRMOoh/preview')" data-mdb-toggle="modal" data-mdb-target="#modal1">[Video Link]</a></small></p>
-                  </ul>
-                  
-                </div>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingExp2Two">
-                <button
-                  class="accordion-button collapsed"
-                  type="button"
-                  data-mdb-toggle="collapse"
-                  data-mdb-target="#collapseExp2Two"
-                  aria-expanded="false"
-                  aria-controls="collapseExp2Two"
-                >
-                Autonomous Lane following and Obstacle Avoidance using a Custom Designed UGV
-                </button>
-              </h2>
-              <div
-                id="collapseExp2Two"
-                class="accordion-collapse collapse"
-                aria-labelledby="headingExp2Two"
-                data-mdb-parent="#accordionExp2"
-              >
-                <div class="accordion-body">
-                  <ul>
-                    <li> Developed a perception algorithm using a monocular camera for an unmanned ground vehicle to identify the objects and mark the road boundaries for autonomous operations.</li>
-                    <li> The YOLO algorithm is used to detect the objects in a path and the bounding values are recorded for the further process.</li>
-                    <li> Various image processing techniques such as contour detection, feature extraction, masking, etc were used to automate the custom designed UGV.</li>
-                    <p class="text-center"><a href="#" onclick="hide_video('https://drive.google.com/file/d/1HJwmBlkFeK8tRuK-AldyhR3X1C14KZSi/preview')" data-mdb-toggle="modal" data-mdb-target="#modal1"><small class="text-primary">[Video Link]</small></a></p>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingExp2Three">
-                <button
-                  class="accordion-button collapsed"
-                  type="button"
-                  data-mdb-toggle="collapse"
-                  data-mdb-target="#collapseExp2Three"
-                  aria-expanded="false"
-                  aria-controls="collapseExp2Three"
-                >
-                Classification of various types of Bread
-                </button>
-              </h2>
-              <div
-                id="collapseExp2Three"
-                class="accordion-collapse collapse"
-                aria-labelledby="headingExp2Three"
-                data-mdb-parent="#accordionExp2"
-              >
-                <div class="accordion-body">
-                  <ul>
-                    <li> Developed a meta-cognitive training approach for the state-of-the-art perception-based classification algorithm (YOLO), to classify 100+ types of bread.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-
-
-
-
-
-          </div>
-          <div
-            class="tab-pane fade"
-            id="list-messages"
-            role="tabpanel"
-            aria-labelledby="list-messages-list"
-          >
-            
-          
-
-
-
-
-
-
-
-          <div class="card border">
-            <div class="row exp-role">
-              <div class="col-md-8">
-                <h4> <b>Research and Development Intern</b> </h4>
-                <p class="text-muted"><b>  Curl Analytics, Bengaluru</b></p>
-                
-              </div>
-              <div class="col-md-4">
-                <i>Jan 2019 - Jul 2020</i>
-              </div>
-            </div>
-            
-            <div class="accordion" id="accordionExp3">
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="headingExp3">
-                  <button
-                    class="accordion-button"
-                    type="button"
-                    data-mdb-toggle="collapse"
-                    data-mdb-target="#collapseOneExp3"
-                    aria-expanded="true"
-                    aria-controls="collapseOneExp3"
-                  >
-                  Road Identification, Following and Tracking (RIFT)
-                  </button>
-                </h2>
-                <div
-                  id="collapseOneExp3"
-                  class="accordion-collapse collapse show"
-                  aria-labelledby="headingExp3"
-                  data-mdb-parent="#accordionExp3"
-                >
-                  <div class="accordion-body">
-                    <ul>
-                      <li> Developed a Road Identification, Following and Tracking (RIFT) algorithm deployed on UAV systems or autonomous operations.</li>
-                      <li> A convolution neural network model (U-Net) is used to segment the road from live stream.</li>
-                      <li> The boundary values of the road are further processed to generate control output for UAV system.</li>
-                      <li> A custom YOLO lite model is used to detect and mark the potholes on the road.</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="accordion-item">
-                <h2 class="accordion-header" id="headingExp3Two">
-                  <button
-                    class="accordion-button collapsed"
-                    type="button"
-                    data-mdb-toggle="collapse"
-                    data-mdb-target="#collapseExp3Two"
-                    aria-expanded="false"
-                    aria-controls="collapseExp3Two"
-                  >
-                  Precision Landing for UAV system
-                  </button>
-                </h2>
-                <div
-                  id="collapseExp3Two"
-                  class="accordion-collapse collapse"
-                  aria-labelledby="headingExp3Two"
-                  data-mdb-parent="#accordionExp3"
-                >
-                  <div class="accordion-body">
-                    <ul>
-                      <li> Developed a precision landing algorithm using computer vision and Aruco markers for UAV.</li>
-                      <li> The Aruco marker is detected from a downward facing monocular camera connected to the UAV.</li>
-                      <li> The bounding values of the Aruco marker are processed to generate control values to land the UAV.</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-             
-            </div>
-  
-          </div>
-  
-
-
-
-
-
-
-
-          
-          
-          
-          
-          </div>
-          <div
-            class="tab-pane fade"
-            id="list-settings"
-            role="tabpanel"
-            aria-labelledby="list-settings-list"
-          >
-            ...
-          </div>
+    </footer>
+
+    <!-- ================= COMMAND PALETTE ================= -->
+    <div class="palette-overlay" id="paletteOverlay" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="palette">
+        <input id="paletteInput" type="text" placeholder="jump to a section, project, or action…" autocomplete="off" spellcheck="false" />
+        <div class="palette-list" id="paletteList"></div>
+        <div class="palette-foot mono">
+          <span><kbd>↑↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span>
         </div>
       </div>
     </div>
-  </div>
 
-
-
-
-  <div
-    class="tab-pane fade"
-    id="ex5-pills-4"
-    role="tabpanel"
-    aria-labelledby="ex5-tab-4"
-  >
-  
-  
-    
-
-    <h3 class="text-muted">Academic Projects</h3>
-    <br>
-
-
-
-
-
-
-
-    <div class="card border">
-     
-      
-      <div class="accordion" id="accordionPro1">
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingPro1">
-            <button
-              class="accordion-button"
-              type="button"
-              data-mdb-toggle="collapse"
-              data-mdb-target="#collapseOnePro1"
-              aria-expanded="true"
-              aria-controls="collapseOnePro1"
-            >
-            Class Attendance System
-            </button>
-          </h2>
-          <div
-            id="collapseOnePro1"
-            class="accordion-collapse collapse show"
-            aria-labelledby="headingPro1"
-            data-mdb-parent="#accordionPro1"
-          >
-            <div class="accordion-body">
-              <div class="row exp-role">
-                <div class="col-md-8">
-                  
-                  <!-- <p class="text-muted"> Guide: Mr. K. K. Singh, Mr. Kumar Anurupam</p> -->
-                </div>
-                <!-- <div class="col-md-4"><i>Aug 2018 - Nov 2018</i></div> -->
-              </div>
-              <ul>
-                <li> Designed a facial recognition-based attendance management solution using OpenCV, machine learning, and deployed it on Heroku with user-friendly front-end and spreadsheet recording.</li>
-                <li> Automated attendance recording for an instructor by capturing classroom pictures from multiple angles and uploading to a portal, resulting in a 95% accurate attendance spreadsheet generation and eliminating manual effort.</li>
-              </ul>
-              
-            </div>
-          </div>
+    <!-- ================= TERMINAL ================= -->
+    <div class="term-overlay" id="termOverlay" role="dialog" aria-modal="true" aria-label="Interactive terminal">
+      <div class="term-win">
+        <div class="term-head">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="term-title">chaitanya@gsu: ~/portfolio</span>
+          <button class="term-close" id="termClose" aria-label="Close terminal">✕</button>
         </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingPro1Two">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-mdb-toggle="collapse"
-              data-mdb-target="#collapsePro1Two"
-              aria-expanded="false"
-              aria-controls="collapsePro1Two"
-            >
-            NewsCategorizer: Real-time Topic Classification and Sentiment Analysis
-            </button>
-          </h2>
-          <div
-            id="collapsePro1Two"
-            class="accordion-collapse collapse"
-            aria-labelledby="headingPro1Two"
-            data-mdb-parent="#accordionPro1"
-          >
-            <div class="accordion-body">
-              <div class="row exp-role">
-                <div class="col-md-8">
-                  
-                  <!-- <p class="text-muted"> Guide: Mr. K. K. Singh, Mr. Kumar Anurupam</p> -->
-                </div>
-                <!-- <div class="col-md-4"><i>Dec 2018 – Apr 2018</i></div> -->
-              </div>
-              <ul>
-                <li> Developed a real-time topic classification and sentiment analysis data science project using transformer and random forest models on a newspaper article dataset.</li>
-                <li> Created a web application with News API to provide categorized news content.</li>
-              </ul>
-            </div>
-          </div>
+        <div class="term-body" id="termBody"></div>
+        <div class="term-input-row">
+          <span class="t-prompt">$</span>
+          <input id="termInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command input" />
         </div>
-        
-
-
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingPro1Three">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-mdb-toggle="collapse"
-              data-mdb-target="#collapsePro1Three"
-              aria-expanded="false"
-              aria-controls="collapsePro1Three"
-            >
-            Personality assessment using facial features
-            </button>
-          </h2>
-          <div
-            id="collapsePro1Three"
-            class="accordion-collapse collapse"
-            aria-labelledby="headingPro1Three"
-            data-mdb-parent="#accordionPro1"
-          >
-            <div class="accordion-body">
-              <div class="row exp-role">
-                <div class="col-md-8">
-                  
-                  <!-- <p class="text-muted"> Guide: Mr. K. K. Singh, Mr. Kumar Anurupam</p> -->
-                </div>
-                <!-- <div class="col-md-4"><i>Dec 2018 – Apr 2018</i></div> -->
-              </div>
-              <ul>
-                <li>A machine learning algorithm was devised to detect faces from a live stream using the HaarCascade classifier.</li>
-                <li> The facial features extracted were utilized to predict personality through a regression model. As such, an individual’s personality and mood can be inferred by analyzing a picture of them..</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-
       </div>
     </div>
 
+    <!-- ================= MOBILE NAV ================= -->
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+    <nav class="nav-drawer" id="navDrawer" aria-label="Mobile"></nav>
 
+    <!-- ================= BOOT ================= -->
+    <div id="boot" aria-hidden="true"><div class="boot-inner mono" id="bootInner"></div></div>
 
-
-
-
-
-  </div>
-  <div
-    class="tab-pane fade"
-    id="ex5-pills-5"
-    role="tabpanel"
-    aria-labelledby="ex5-tab-5"
-  >
-
-  <h3 class="text-muted">Publications</h3>
-  <br>
-  <div class="list-group">
-    <a href="#" target="_blank"  class="list-group-item list-group-item-action pub-div" aria-current="true">
-      <div class="d-flex w-100 justify-content-between">
-        <h5 class="mb-1">Developing and Characterizing the Baseline Standard to Evaluate Virtual Camera Based Hand Rehabilitation (Submitted)</h5>
-        <small>2023</small>
-        
-      </div>
-      <p class="mb-1">
-        IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies, 2023 &ensp;<i class="fas fa-file-alt fa-lg"></i>
-      </p>
-    </a>
-    <br>
-  </div>
-  <div class="list-group">
-    <a href="https://ieeexplore.ieee.org/document/9622631" target="_blank"  class="list-group-item list-group-item-action pub-div" aria-current="true">
-      <div class="d-flex w-100 justify-content-between">
-        <h5 class="mb-1">Fast Obstacle Avoidance Motion in SmallQuadcopter operation in a Cluttered Environment</h5>
-        <small>2021</small>
-        
-      </div>
-      <p class="mb-1">
-        IEEE International Conference on Electronics, Computing & Communication Technologies, 2021 &ensp;<i class="fas fa-file-alt fa-lg"></i>
-      </p>
-    </a>
-    <br>
-  </div>
-
-
-  <!-- <h3 class="text-muted">Skills</h3>
-  <br> -->
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Button trigger modal -->
-<!-- <button  onclick="hide_video('https://drive.google.com/file/d/1zEmqKZLK894YDVWda-IIMhoRtWme1JFe/preview')"
-  type="button"
-  class="btn btn-primary"
-  data-mdb-toggle="modal"
-  data-mdb-target="#modal1"
->
-  Launch demo modal
-</button> -->
-
-<!-- Modal -->
-
-
-
-
-
-
-  </div>
-</div>
-</div>
-<!-- Pills content -->
-
-<div class="card-footer text-center text-muted"><a href="https://github.com/ChaitanyaGadde98" target="_blank" ><i class="fab text-muted fa-github fa-2x bottom-icon"></i> </a>&emsp;&emsp;<a href="https://in.linkedin.com/in/chaitanyagadde98" target="_blank" ><i class="fab text-muted fa-linkedin-in fa-2x bottom-icon"></i> </a>&emsp;&emsp;<i class="fas text-muted fa-envelope fa-2x bottom-icon"></i> </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div
-class="modal fade"
-id="modal1"
-tabindex="-1"
-aria-labelledby="modal1Label"
-aria-hidden="true"
->
-<div class="modal-dialog modal-xl">
-  <div class="modal-content">
-    <div class="modal-header">
-      <h5 class="modal-title" id="modal1Label">Video</h5>
-      <button
-        type="button"
-        class="btn-close"
-        data-mdb-dismiss="modal"
-        aria-label="Close"
-      ></button>
-    </div>
-    <div class="modal-body" id="project_video">
-      <div style="width: 80px; height: 80px; position: absolute; opacity: 0; right: 0px; top: 0px;">&nbsp;</div>
-    </div>
-    <div class="modal-footer">
-      <button type="button" class="btn btn-primary" data-mdb-dismiss="modal">Close</button>
-    </div>
-  </div>
-</div>
-</div>
-
-
-</div>
-</div>
-    <!-- MDB -->
-    <script type="text/javascript" src="js/mdb.min.js"></script>
-    <!-- Custom scripts -->
-    <script type="text/javascript"></script>
-    <script type="text/javascript" src="js/bs-stepper.min.js"></script>
-    <script>
-      function hide_video(url){
-        document.getElementById("project_video").innerHTML=`<iframe src=${url} width="100%" height="600px" allow="autoplay" controls controlsList="nodownload" allowfullscreen> </iframe>`
-      }
-    $('#modal1').on('hidden.bs.modal', function () {
-        document.getElementById("project_video").innerHTML=""
-    });
-    </script>
-  
+    <script src="js/main.js"></script>
   </body>
 </html>
