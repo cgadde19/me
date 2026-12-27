@@ -115,6 +115,15 @@ h1 {
   background: rgba(46, 102, 197, 0.22);
 }
 
+/* ---------- Focus-area keyword pills ---------- */
+.kw-badge {
+  background: var(--blue-050);
+  color: var(--blue-700);
+  font-weight: 500;
+  font-size: 0.78rem;
+  padding: 0.45em 0.85em;
+}
+
 /* ---------- Footer ---------- */
 .footer-social {
   display: flex;
